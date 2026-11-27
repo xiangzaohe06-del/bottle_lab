@@ -1,41 +1,68 @@
-
-# Python 环境
-.venv/
-venv/
-.labelme/
-__pycache__/
-*.pyc
-*.pyo
-
-# Ultralytics
-.ultralytics/
-Ultralytics/
-
-# 编译产物
-build/
-build-classroom/
-bin/
-
-# 缓存与数据集
-cache/
-datasets/
-
-# 训练结果
-runs/
-
-# 模型文件
-*.pt
-*.onnx
-*.engine
-*.pth
-
-# 密钥
+# Credentials and machine configuration
 .env
 .env.*
 !.env.example
-
-# 临时文件
-*.log
+*.pem
+*.key
+*.p12
+*.pfx
+*.keystore
+credentials*
+secrets*
+*service-account*.json
+.aws/
+.azure/
+.ssh/
+.codex/
+.agents/
+.claude/
+.ultralytics/
+settings.json
+persistent_cache.json
+*local.json
+*local.yaml
+# Environments, editors and generated files
+.venv/
+.labelme/
+venv/
+env/
+.conda/
+.vscode/
 .idea/
-.DS_Store
+__pycache__/
+*.py[cod]
+.pytest_cache/
+build*/
+bin/
+dist/
+*.exe
+*.dll
+*.obj
+*.o
+*.pdb
+# Data, personal annotations, models, screenshots and logs
+datasets/
+data/
+cache/
+runs/
+evidence/
+outputs/
+*.pt
+*.pth
+*.onnx
+*.engine
+*.tflite
+*.zip
+*.7z
+*.log
+*.jsonl
+*.jpg
+*.jpeg
+*.png
+*.webp
+*.mp4
+*.avi
+*.xls
+*.xlsx
 Thumbs.db
+.DS_Store

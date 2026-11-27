@@ -1,2 +1,0 @@
--r requirements.txt
-# Compatibility alias: the primary requirements now include ONNX/ONNX Runtime.

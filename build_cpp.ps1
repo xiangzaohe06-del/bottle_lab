@@ -1,6 +1,6 @@
 param(
-    [string]$QtPrefix = 'D:/QT/6.12.0/mingw_64',
-    [string]$CompilerBin = 'C:/mingw64/bin',
+    [Parameter(Mandatory=$true)][string]$QtPrefix,
+    [Parameter(Mandatory=$true)][string]$CompilerBin,
     [string]$BuildDir = "$PSScriptRoot/build"
 )
 $ErrorActionPreference = 'Stop'
