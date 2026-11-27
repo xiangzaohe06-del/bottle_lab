@@ -2,13 +2,9 @@
 
 **训练效果改进（2026-10-30）**：已完成保留瓶子分类权重的640微调及公平评估，使用说明与限制见 [TRAINING_IMPROVEMENT.md](TRAINING_IMPROVEMENT.md)。以后Qt训练默认使用该迁移方案，复现本次10轮训练可运行 `train_improved.bat`。
 
-**2026-10-30课堂版已完成**：默认run.bat启动bin/BottleLabClassroom.exe，提供LabelMe标注、训练实时指标、普通模型推理、INT8量化及INT8模型推理五页。今日演示步骤、方案和实测边界见[CLASSROOM_2026-10-30.md](CLASSROOM_2026-10-30.md)。通信、量化、推理需求分别见communication_requirements.md、quantization_requirements.md、inference_requirements.md。
+**2026-10-30已完成**：默认run.bat启动bin/BottleLabClassroom.exe，提供LabelMe标注、训练实时指标、普通模型推理、INT8量化及INT8模型推理五页。今日演示步骤、方案和实测边界见[CLASSROOM_2026-10-30.md](CLASSROOM_2026-10-30.md)。通信、量化、推理需求分别见communication_requirements.md、quantization_requirements.md、inference_requirements.md。
 
 适用日期：2026-10-16。最小链路：小型真实数据集 → 检查/修改矩形标注 → YOLO11n 训练 → 保存权重 → 图片推理。
-
-**教师的 `26-27_工程案例.xls` 未提供，尚未填写，也无法核验全班场景是否重复。**
-可向表格填写的候选描述：`桌面及回收场景瓶子单类目标检测与标注训练系统（bottle）`。
-提交前仍需由你打开老师原表确认未重复，并填写姓名、学号等实际字段。
 
 ## 1. 启动 C++ 界面
 **主界面使用 C++17 + Qt6 Widgets，实际标注由官方 LabelMe 7.8.1 独立窗口完成。** C++负责目录管理、启动LabelMe、JSON同步、只读预览及训练控制；Python负责JSON转换和YOLO训练/推理。
