@@ -1,0 +1,41 @@
+
+# Python 环境
+.venv/
+venv/
+.labelme/
+__pycache__/
+*.pyc
+*.pyo
+
+# Ultralytics
+.ultralytics/
+Ultralytics/
+
+# 编译产物
+build/
+build-classroom/
+bin/
+
+# 缓存与数据集
+cache/
+datasets/
+
+# 训练结果
+runs/
+
+# 模型文件
+*.pt
+*.onnx
+*.engine
+*.pth
+
+# 密钥
+.env
+.env.*
+!.env.example
+
+# 临时文件
+*.log
+.idea/
+.DS_Store
+Thumbs.db

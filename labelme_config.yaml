@@ -1,0 +1,5 @@
+labels:
+  - bottle
+validate_label: exact
+with_image_data: false
+auto_save: false
